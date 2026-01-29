@@ -3,7 +3,6 @@
 # 🔍 Project Overview
 This project involves building an end-to-end Mobile Sales Dashboard using Power BI.  
 The dashboard helps analyze mobile sales performance across different cities, brands, models, payment methods, and customer ratings to support business decision-making.
-
 This project demonstrates my ability to handle data from raw format to report-ready insights.
 
 # 🛠 Tools & Technologies
@@ -56,7 +55,8 @@ Each row represents a single mobile sales transaction.
 - Interactive slicers for Month, Brand, Mobile Model, and Payment Method  
 
 # 📸 Dashboard Preview
-Screenshots of the dashboard are available in the **Screenshots** folder.
+Below is a preview of the Mobile Sales Dashboard created using Power BI.
+![Mobile Sales Dashboard](https://github.com/PoojaNamdev/PowerBI-Mobile-Sales-Dashboard/blob/main/Dashboard_image.png)
 
 
 # 🎯 Key Learnings
